@@ -1,0 +1,21 @@
+/* Site navigation: identity, destinations, then search. */
+.site-header{height:74px;padding:0 max(24px,calc((100% - 1176px)/2));gap:40px;display:flex;align-items:center;justify-content:space-between;background:#111216ed;border-bottom:1px solid #ffffff10;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.site-header .brand{font-size:16px;font-weight:500;letter-spacing:-.45px;flex-shrink:0;color:#ece9ef}
+.site-header nav{display:flex;position:static;align-items:center;justify-content:space-between;flex:1;gap:30px;margin:0;padding:0;background:transparent;border:0;box-shadow:none;flex-direction:row}
+.site-header .nav-links{display:flex;align-items:center;justify-content:center;gap:22px;flex:1}
+.site-header .nav-links>a{display:block;white-space:nowrap;font-size:12px;font-weight:400;line-height:1.5;padding:26px 0;color:#a6a1af;transition:color .16s ease}
+.site-header .nav-links>a:hover{color:#f3f1ed}
+.site-header .nav-links>a[aria-current]{color:#e3d8f2}
+.site-header .nav-links>a[aria-current]:after{display:block;content:'';position:absolute;height:2px;left:0;right:0;bottom:15px;background:#bca8d8;border-radius:2px}
+.site-header .site-search{display:flex;align-items:center;gap:8px;width:148px;flex-shrink:0;margin:0;padding:0 10px;background:#ffffff03;border:1px solid #ffffff14;border-radius:6px;transition:border-color .16s ease}
+.site-header .site-search:focus-within{border-color:#c4b4f066;background:#ffffff05}
+.site-header .nav-search-label{display:flex;align-items:center;flex-shrink:0;color:#96919f;cursor:text}
+.site-header #site-search{display:block;width:100%;min-width:0;padding:9px 0;border:0;border-radius:0;background:transparent;box-shadow:none;font-size:12px;line-height:1.5;color:#e4dfe9;outline:none}
+.site-header #site-search::placeholder{color:#898491}
+.site-header #site-results{top:calc(100% + 11px);left:auto;right:0;width:280px;max-width:calc(100vw - 48px);padding:7px;border:1px solid #ffffff1b;background:#1a1b22;border-radius:8px;box-shadow:0 18px 45px #0005}
+.site-header #site-results a{font-size:13px;line-height:1.6;border-radius:4px;padding:11px 12px;color:#c8c2d1}
+.site-header #site-results a:hover{background:#ffffff08;color:#f3f1ed}
+.site-header .menu{display:none}
+@media(min-width:861px) and (max-width:1100px){.site-header{gap:28px}.site-header .site-search{display:none}.site-header nav{flex:0 1 auto}.site-header .nav-links{gap:22px}}
+@media(max-width:860px){.site-header{height:66px;gap:20px;padding:0 24px}.site-header .brand{font-size:16px}.site-header .menu{display:flex;align-items:center;gap:12px;margin-left:auto;font-size:12px;line-height:1.5;padding:8px 10px;color:#d4cedd;border:1px solid #ffffff1a;border-radius:5px;background:transparent}.site-header .menu-icon{width:15px;display:flex;flex-direction:column;gap:4px}.site-header .menu-icon i{display:block;width:15px;height:1px;background:currentColor;transition:transform .16s ease}.site-header .menu[aria-expanded=true] .menu-icon i:first-child{transform:translateY(2.5px) rotate(45deg)}.site-header .menu[aria-expanded=true] .menu-icon i:last-child{transform:translateY(-2.5px) rotate(-45deg)}.site-header nav{display:none;position:absolute;top:65px;left:0;right:0;max-height:calc(100dvh - 66px);overflow-y:auto;flex-direction:column;align-items:stretch;gap:18px;margin:0;padding:18px 24px 24px;background:#16171dfc;border-bottom:1px solid #ffffff1a;box-shadow:0 20px 35px #0004}.site-header nav.open{display:flex}.site-header .nav-links{display:flex;flex-direction:column;align-items:stretch;gap:3px}.site-header .nav-links>a{padding:11px 12px;font-size:14px;border-radius:5px}.site-header .nav-links>a[aria-current]{background:#c4b4f00c;color:#e3d8f2}.site-header .nav-links>a[aria-current]:after{display:none}.site-header .site-search{display:flex;width:100%;padding:0 12px}.site-header #site-search{font-size:16px;padding:11px 0}.site-header #site-results{position:static;width:100%;max-width:none;box-shadow:none;margin-top:0;grid-column:1/-1;border-width:1px 0 0;border-radius:0;background:transparent;padding:7px 0}.site-header .site-search{display:grid;grid-template-columns:15px minmax(0,1fr);gap:0 10px}.site-header #site-results[hidden]{display:none}}
+@media(prefers-reduced-motion:reduce){.site-header *{transition:none!important}}

@@ -1,0 +1,27 @@
+/* CV: one reading column and a shared rhythm for all three sections. */
+#cv .cv-section{padding-top:44px}
+#cv .page-title+.cv-section{padding-top:30px}
+#cv .cv-section>h2{font-size:25px;line-height:1.35;font-weight:500;letter-spacing:-.6px;margin:0 0 20px;color:#ece9ef}
+#cv .timeline-row{display:block;margin:0;padding:21px 0;border:0;border-top:1px solid #ffffff14}
+#cv .timeline-row:last-child{padding-bottom:0}
+#cv .timeline-row:before{display:none}
+#cv .timeline-row time,#cv .cv-honors time{float:none;display:block;font-size:12px;line-height:1.8;letter-spacing:0;color:#96919f;margin:0 0 8px;font-variant-numeric:tabular-nums}
+#cv .cv-entry{min-width:0}
+#cv .cv-entry h3{font-size:18px;line-height:1.5;font-weight:500;letter-spacing:-.2px;margin:0 0 5px;text-wrap:pretty}
+#cv .cv-institution{font-size:14px;line-height:1.8;color:#b5b2bd;margin:0;max-width:620px;text-wrap:pretty}
+#cv .cv-note{font-size:13px;line-height:1.85;color:#96919f;max-width:620px;margin:10px 0 0;text-wrap:pretty}
+#cv #appointments .timeline-row:first-child .cv-entry h3{color:#d8cbee}
+#cv .cv-honors{margin-top:0}
+#cv .cv-honors ul{list-style:none;margin:0;padding:0}
+#cv .cv-honors li{display:block;font-size:17px;line-height:1.6;font-weight:400;color:#d4d0db;padding:21px 0;border-top:1px solid #ffffff14;text-wrap:pretty}
+#cv .cv-honors li:last-child{padding-bottom:0}
+#cv .cv-honors li>span{display:block;max-width:660px}
+@media(max-width:760px){
+ #cv .cv-section{padding-top:36px}
+ #cv .page-title+.cv-section{padding-top:24px}
+ #cv .cv-section>h2{font-size:23px;margin-bottom:18px}
+ #cv .timeline-row,#cv .cv-honors li{padding-top:19px;padding-bottom:19px}
+ #cv .timeline-row:last-child,#cv .cv-honors li:last-child{padding-bottom:0}
+ #cv .cv-entry h3{font-size:17px}
+ #cv .cv-honors li{font-size:16px;line-height:1.65}
+}

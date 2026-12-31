@@ -1,0 +1,23 @@
+/* A single reading column with clear section, category, and member levels. */
+#group .mentorship{padding-top:38px}
+#group .mentorship-group>h2{font-size:25px;line-height:1.35;font-weight:500;letter-spacing:-.6px;margin:0 0 28px;color:#ece9ef}
+#group .member-category{margin:0}
+#group .member-category+.member-category{margin-top:34px}
+#group .member-category-title{font-size:16px;line-height:1.6;font-weight:500;letter-spacing:-.15px;color:#d8cbee;margin:0;padding:0 0 13px;border-bottom:1px solid #ffffff20}
+#group .mentee{padding:22px 0;border-bottom:1px solid #ffffff12}
+#group .mentee:last-child{border-bottom:0;padding-bottom:0}
+#group .mentee h4{font-size:18px;line-height:1.5;font-weight:500;letter-spacing:-.2px;margin:0 0 8px;color:#ece9ef}
+#group .mentee-institution{display:block;font-size:14px;line-height:1.8;font-weight:400;color:#b5b2bd;letter-spacing:0;margin-top:5px;text-wrap:pretty;max-width:620px}
+#group .mentee-details{font-size:13px;line-height:1.8;color:#96919f;margin:0;font-variant-numeric:tabular-nums;text-wrap:pretty}
+#group .current-position{font-size:14px;line-height:1.8;color:#b5b2bd;margin:10px 0 0;max-width:620px;text-wrap:pretty}
+#group .current-position>span{color:#d4d0db;margin-right:5px}
+#group .alumni-group{margin-top:52px;padding-top:38px;border-top:1px solid #ffffff20}
+@media(max-width:760px){
+ #group .mentorship{padding-top:30px}
+ #group .mentorship-group>h2{font-size:23px;margin-bottom:24px}
+ #group .member-category+.member-category{margin-top:30px}
+ #group .member-category-title{font-size:15px;padding-bottom:12px}
+ #group .mentee{padding:20px 0}
+ #group .mentee h4{font-size:17px}
+ #group .alumni-group{margin-top:40px;padding-top:30px}
+}

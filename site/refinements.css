@@ -1,0 +1,70 @@
+/* Shared finishing rules. Section-specific layouts remain in their own sheets. */
+:root{--reading-title:clamp(36px,4vw,48px);--reading-section:25px;--reading-body:#b5b2bd;--reading-muted:#96919f;--reading-rule:#ffffff14}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:90px}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main,footer{width:calc(100% - 48px);max-width:1176px;margin-left:auto;margin-right:auto}
+:is(#cv,#research,#grants,#teaching,#group,#conferences,#opportunities).page{padding:40px 50px 48px}
+:is(#cv,#research,#grants,#teaching,#group,#conferences,#opportunities) .page-title{padding:30px 0 38px}
+:is(#cv,#research,#grants,#teaching,#group,#conferences,#opportunities) .page-title h1{font-size:var(--reading-title);line-height:1.15;font-weight:500;letter-spacing:-.04em;margin:0 0 16px}
+:is(#cv,#research,#grants,#teaching,#group,#conferences,#opportunities) .page-title p{font-size:16px;line-height:1.7;color:var(--reading-body);margin:0;max-width:620px;text-wrap:pretty}
+.page .back-home{display:inline-flex;align-items:center;min-height:32px;font-size:11px;line-height:1.5;letter-spacing:.7px;color:#b0a5c0}
+.page .back-home:hover{color:#e3d8f2}
+.page :is(h1,h2,h3,h4,p,li){overflow-wrap:break-word}
+#research .filter-buttons{margin-bottom:0}
+#research .search-box{display:flex;align-items:center;gap:9px}
+#research .paper-links:empty{display:none}
+#opportunities .direction-grid>*{min-width:0}
+#opportunities .op-contact>*{min-width:0}
+#group .mentee-institution{overflow-wrap:break-word}
+footer{border-top:1px solid var(--reading-rule);font-size:12px;color:var(--reading-muted);padding:25px 0 30px}
+[hidden]{display:none!important}
+@media(max-width:760px){
+ html{scroll-padding-top:80px}
+ main,footer{width:calc(100% - 32px)}
+ :is(#cv,#research,#grants,#teaching,#group,#conferences,#opportunities).page{padding:24px 22px 30px;margin:20px 0 36px}
+ :is(#cv,#research,#grants,#teaching,#group,#conferences,#opportunities) .page-title{padding:20px 0 28px}
+ :is(#cv,#research,#grants,#teaching,#group,#conferences,#opportunities) .page-title p{font-size:15px;line-height:1.75}
+ .page .back-home{min-height:40px}
+ #home .profile-links a{min-height:44px;font-size:12px}
+ #home .home-details{padding-left:4px;padding-right:4px}
+ #home .contact-card{margin-top:0}
+ #research .filter-buttons button{min-height:44px;padding:10px 13px}
+ #research .search-box input{font-size:16px;min-height:44px}
+ #research .paper-links a{display:inline-flex;align-items:center;min-height:36px;font-size:12px}
+ #research .paper-links{margin-top:9px;gap:2px 16px}
+ #cv .cv-note,#cv .cv-service-row li{line-height:1.85}
+ #teaching .course-scroll{overflow:visible}
+ #teaching .course-table{display:block;min-width:0;table-layout:auto}
+ #teaching .course-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+ #teaching .course-table tbody{display:block}
+ #teaching .course-table tr{display:block;padding:20px 0;border-top:1px solid var(--reading-rule)}
+ #teaching .course-table td{display:block;width:auto;padding:0;border:0}
+ #teaching .course-table td:first-child{font-family:inherit;font-size:12px;line-height:1.7;white-space:normal;margin:0 0 6px}
+ #teaching .course-table td:nth-child(2){font-size:15px;line-height:1.75;color:#ded9e5;margin:0 0 7px}
+ #teaching .course-table td:last-child{font-size:12px;line-height:1.8;padding:0}
+ #teaching .course-table td:last-child:before{content:'Term: ';color:#b5b2bd}
+ #group .mentee-institution{display:block;font-size:14px;line-height:1.8;margin-top:3px}
+ #group .current-position{font-size:14px;line-height:1.8}
+ #group .current-position>span{display:block;margin-right:0}
+ #opportunities .op-section-heading>p{font-size:14px}
+ footer{padding:22px 4px 28px}
+}
+@media(max-width:480px){
+ main,footer{width:calc(100% - 24px)}
+ :is(#cv,#research,#grants,#teaching,#group,#conferences,#opportunities).page{padding:20px 18px 26px;border-radius:8px}
+ :is(#cv,#research,#grants,#teaching,#group,#conferences,#opportunities) .page-title h1{font-size:clamp(30px,8.5vw,36px)}
+ #home .centered-hero{padding-left:8px;padding-right:8px;min-height:520px}
+ #home .centered-hero h1{font-size:clamp(40px,11vw,48px)}
+ #home .centered-hero .actions{gap:12px 20px}
+ #home .contact-card{padding:23px 20px}
+ .site-header{padding-left:20px;padding-right:20px}
+ .site-header .menu{min-height:44px}
+ #opportunities .op-contact{padding:22px 18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.page{animation:none}a,button{transition:none!important}}
+
+#opportunities .email-button{display:inline-flex;align-items:center;justify-content:center;gap:18px;min-height:44px;margin-top:16px;padding:10px 16px;font-family:inherit;font-size:13px;font-weight:500;line-height:1.5;color:#19191e;background:#f1efe9;border:1px solid #f1efe9;border-radius:5px;cursor:pointer}
+#opportunities .email-button:hover{background:#fff;border-color:#fff}
+#opportunities .email-button:focus-visible{outline:2px solid #c4b4f0;outline-offset:5px}
+
+#opportunities .op-email .email-button{margin-top:0}

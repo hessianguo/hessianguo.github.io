@@ -1,0 +1,33 @@
+/* Teaching: calm course tables and a distinct mentorship hierarchy. */
+#teaching.page{padding:40px 50px 48px}
+#teaching .page-title{padding:30px 0 38px}
+#teaching .page-title h1{font-size:clamp(36px,4vw,48px);font-weight:500;line-height:1.15;letter-spacing:-.04em;margin:0 0 16px}
+#teaching .page-title p{font-size:16px;line-height:1.7;color:#b5b2bd;margin:0;max-width:620px}
+#teaching .course-section{padding-top:38px}
+#teaching .list-heading,#teaching .mentorship>h2{font-size:25px;line-height:1.35;font-weight:500;letter-spacing:-.6px;margin:0 0 23px;text-wrap:balance}
+#teaching .course-scroll{overflow-x:auto;outline-offset:5px}
+#teaching .course-table{width:100%;border-collapse:collapse;margin:0;table-layout:fixed;min-width:580px}
+#teaching .course-table th{text-align:left;font-size:10px;line-height:1.6;letter-spacing:1px;font-weight:500;color:#96919f;padding:0 16px 13px 0;border-bottom:1px solid #ffffff20}
+#teaching .course-table th:first-child{width:18%}
+#teaching .course-table th:nth-child(2){width:52%}
+#teaching .course-table th:last-child{width:30%}
+#teaching .course-table td{vertical-align:top;padding:18px 20px 18px 0;border-bottom:1px solid #ffffff12;line-height:1.75;font-size:14px}
+#teaching .course-table td:first-child{font-size:11px;color:#b9aecb;white-space:nowrap;word-break:normal;letter-spacing:.2px}
+#teaching .course-table td:nth-child(2){color:#d4d0db;font-weight:400;text-wrap:pretty}
+#teaching .course-table td:last-child{padding-right:0;color:#96919f;font-size:12px;font-variant-numeric:tabular-nums}
+#teaching .mentorship{padding-top:48px;margin-top:8px}
+#teaching .mentorship-group{margin-top:27px}
+#teaching .mentorship-group>h3{font-size:19px;line-height:1.5;font-weight:500;letter-spacing:-.25px;color:#d8cbee;margin:0 0 8px}
+#teaching .mentee{padding:21px 0;border-bottom:1px solid #ffffff12}
+#teaching .mentee :is(h4,h5){font-size:17px;line-height:1.65;font-weight:500;letter-spacing:-.15px;margin:0 0 7px;color:#ece9ef}
+#teaching .mentee-institution{font-size:14px;font-weight:400;color:#b5b2bd;letter-spacing:0}
+#teaching abbr{text-decoration:none}
+#teaching .mentee-details{font-size:12px;line-height:1.8;color:#96919f;margin:0}
+#teaching .current-position{font-size:13px;line-height:1.8;color:#b5b2bd;margin:10px 0 0}
+#teaching .current-position>span{color:#d4d0db;margin-right:5px}
+@media(max-width:760px){#teaching.page{padding:26px 22px 28px}#teaching .page-title{padding:24px 0 28px}#teaching .page-title p{font-size:15px}#teaching .course-section{padding-top:32px}#teaching .list-heading,#teaching .mentorship>h2{font-size:23px;margin-bottom:20px;text-wrap:pretty}#teaching .course-table{min-width:540px}#teaching .course-table td{padding:16px 18px 16px 0;font-size:13px}#teaching .mentorship{padding-top:36px}#teaching .mentee :is(h4,h5){font-size:16px}#teaching .mentee-institution{font-size:13px}}
+
+#teaching .member-category{margin-top:22px}
+#teaching .member-category-title{font-size:14px;line-height:1.6;font-weight:500;letter-spacing:0;color:#b5b2bd;margin:0 0 2px}
+#teaching .alumni-group{margin-top:38px;padding-top:30px;border-top:1px solid #ffffff20}
+#teaching .alumni-group>.member-category+.member-category{margin-top:30px}

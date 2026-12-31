@@ -1,0 +1,30 @@
+/* Opportunities: two research directions, followed by two clear recruitment paths. */
+#opportunities.page{padding:40px 50px 48px}
+#opportunities .page-title{padding:30px 0 38px}
+#opportunities .page-title h1{font-size:clamp(36px,4vw,48px);line-height:1.15;letter-spacing:-.04em;margin:0 0 16px;font-weight:500}
+#opportunities .page-title p{font-size:16px;line-height:1.7;color:#b5b2bd;max-width:570px;margin:0;text-wrap:pretty}
+#opportunities .op-section{padding-top:42px}
+#opportunities .op-section-heading{margin-bottom:25px}
+#opportunities h2{font-size:25px;line-height:1.3;letter-spacing:-.6px;font-weight:500;margin:0 0 9px}
+#opportunities .op-section-heading>p{font-size:14px;line-height:1.7;color:#96919f;margin:0}
+#opportunities .direction-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+#opportunities .direction{padding:22px 0 25px;border-top:1px solid #c4b4f038}
+#opportunities .direction+.direction{padding-left:30px;border-left:1px solid #ffffff12}
+#opportunities .op-label{display:block;font-size:11px;line-height:1.6;font-weight:500;letter-spacing:.4px;color:#b9aecb;margin-bottom:13px}
+#opportunities h3{font-size:23px;line-height:1.35;font-weight:500;letter-spacing:-.5px;margin:0 0 15px;text-wrap:balance}
+#opportunities .direction p,#opportunities .position-content>p{font-size:15px;line-height:1.85;color:#b5b2bd;margin:0;text-wrap:pretty}
+#opportunities .positions{padding-top:28px}
+#opportunities .position-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:44px;padding:30px 0 32px;border-top:1px solid #ffffff16}
+#opportunities .position-title .op-label{color:#96919f;font-size:10px;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px}
+#opportunities .position-title h3{font-size:24px;line-height:1.35;margin:0}
+#opportunities .position-content .compensation{color:#d8cbee;font-size:14px;margin-top:16px;padding-left:13px;border-left:2px solid #c4b4f077}
+#opportunities .application-note{margin-top:23px}
+#opportunities .application-note h4{font-size:12px;line-height:1.5;font-weight:500;color:#d4d0db;margin:0 0 7px}
+#opportunities .application-note p{font-size:13px;line-height:1.8;color:#96919f;margin:0;text-wrap:pretty}
+#opportunities .op-contact{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:34px;align-items:center;padding:28px 30px;margin-top:20px;background:#ffffff03;border:1px solid #ffffff14;border-radius:8px}
+#opportunities .op-contact h2{font-size:23px;margin-bottom:10px}
+#opportunities .op-contact p{font-size:13px;line-height:1.8;color:#b5b2bd;margin:0;max-width:380px}
+#opportunities .op-email{padding-left:26px;border-left:1px solid #ffffff16}
+#opportunities .op-email .op-label{margin-bottom:7px;color:#96919f}
+#opportunities .op-email p{color:#c8bedb;overflow-wrap:anywhere}
+@media(max-width:760px){#opportunities.page{padding:26px 22px 28px}#opportunities .page-title{padding:24px 0 28px}#opportunities .page-title p{font-size:15px}#opportunities .op-section{padding-top:32px}#opportunities h2{font-size:23px}#opportunities .direction-grid{grid-template-columns:1fr;gap:0}#opportunities .direction{padding:22px 0}#opportunities .direction+.direction{padding-left:0;border-left:0}#opportunities .position-row{grid-template-columns:1fr;gap:20px;padding:26px 0}#opportunities .position-title h3{font-size:23px}#opportunities .position-title h3 br{display:none}#opportunities .op-contact{grid-template-columns:1fr;gap:22px;padding:23px 20px}#opportunities .op-email{padding:18px 0 0;border-left:0;border-top:1px solid #ffffff16}}
